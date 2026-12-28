@@ -43,6 +43,28 @@ A cheerful golden-tan dog with floppy ears, a curled tail, cream markings, and a
 
 ---
 
+## WhatsApp / Chat Animated Stickers (`512×512` Transparent)
+
+All 10 Archico actions are packaged as `512×512` transparent stickers (crisp 2× pixel-art scale, clean edges on both light & dark chat wallpapers) in two ready-to-use formats:
+
+- **Transparent GIFs (`stickers/gif/`):** Drag and drop into WhatsApp Desktop/Web, Slack, Discord, Telegram, or mobile sticker apps.
+- **Native WhatsApp Animated WebP (`stickers/webp/`):** Exact WhatsApp animated sticker spec (`512×512`, lossless RGBA WebP, all `< 500 KB`) for direct import into WhatsApp sticker packs (e.g., Sticker Maker / Sticker.ly).
+
+| Sticker | Transparent GIF (`512×512`) | WhatsApp WebP (`512×512`, < 500 KB) |
+| --- | --- | --- |
+| **Waving** (*Hi!*) | [`archico-waving.gif`](./stickers/gif/archico-waving.gif) | [`archico-waving.webp`](./stickers/webp/archico-waving.webp) |
+| **Working** (*Laptop*) | [`archico-working.gif`](./stickers/gif/archico-working.gif) | [`archico-working.webp`](./stickers/webp/archico-working.webp) |
+| **Review** (*Magnifying glass*) | [`archico-review.gif`](./stickers/gif/archico-review.gif) | [`archico-review.webp`](./stickers/webp/archico-review.webp) |
+| **Waiting** (*Gold bell*) | [`archico-waiting.gif`](./stickers/gif/archico-waiting.gif) | [`archico-waiting.webp`](./stickers/webp/archico-waiting.webp) |
+| **Jumping** (*Yay!*) | [`archico-jumping.gif`](./stickers/gif/archico-jumping.gif) | [`archico-jumping.webp`](./stickers/webp/archico-jumping.webp) |
+| **Failed** (*Oops*) | [`archico-failed.gif`](./stickers/gif/archico-failed.gif) | [`archico-failed.webp`](./stickers/webp/archico-failed.webp) |
+| **Idle** | [`archico-idle.gif`](./stickers/gif/archico-idle.gif) | [`archico-idle.webp`](./stickers/webp/archico-idle.webp) |
+| **Run Right** (*On my way!*) | [`archico-run-right.gif`](./stickers/gif/archico-run-right.gif) | [`archico-run-right.webp`](./stickers/webp/archico-run-right.webp) |
+| **Run Left** | [`archico-run-left.gif`](./stickers/gif/archico-run-left.gif) | [`archico-run-left.webp`](./stickers/webp/archico-run-left.webp) |
+| **Look Around** (*360°*) | [`archico-look.gif`](./stickers/gif/archico-look.gif) | [`archico-look.webp`](./stickers/webp/archico-look.webp) |
+
+---
+
 ## Sprite Sheet Spec (`v2`)
 
 | Row | State | Frames | Notes |
